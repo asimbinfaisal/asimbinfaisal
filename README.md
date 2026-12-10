@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Asim 👋</h1>
-<p align="center">Backend & Web Developer</p>
+<p align="center">Backend · Web · Mobile App Developer</p>
 
 <p align="center">
-I build the backend and the web side of apps and websites: databases, server logic and clean interfaces.<br>
+I build mobile apps and websites, from the database and server logic to clean, easy-to-use interfaces.<br>
 I like turning an idea into something that works end to end, from the design to the database.
 </p>
 
@@ -18,9 +18,3 @@ I like turning an idea into something that works end to end, from the design to 
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=asimbinfaisal&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" alt="Asim's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asimbinfaisal&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
-</p>
