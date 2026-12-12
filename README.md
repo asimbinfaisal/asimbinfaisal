@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Asim 👋</h1>
+<h1 align="center">Hi, I'm Abu Ali </h1>
 <p align="center">Backend · Web · Mobile App Developer</p>
 
 <p align="center">
